@@ -1,0 +1,192 @@
+E:\Cong_ty\Lap trinh ngoai\Gui Duc\Code Trai da phan quyen\soucre\PFrmDmvt2\bin\Debug\PFrmDmvt2.dll
+E:\Cong_ty\Lap trinh ngoai\Gui Duc\Code Trai da phan quyen\soucre\PFrmDmvt2\bin\Debug\PFrmDmvt2.pdb
+E:\Cong_ty\Lap trinh ngoai\Gui Duc\Code Trai da phan quyen\soucre\PFrmDmvt2\bin\Debug\PFrmDmvt2.xml
+E:\Cong_ty\Lap trinh ngoai\Gui Duc\Code Trai da phan quyen\soucre\PFrmDmvt2\bin\Debug\hg3.dll
+E:\Cong_ty\Lap trinh ngoai\Gui Duc\Code Trai da phan quyen\soucre\PFrmDmvt2\bin\Debug\Hgbarcode.dll
+E:\Cong_ty\Lap trinh ngoai\Gui Duc\Code Trai da phan quyen\soucre\PFrmDmvt2\bin\Debug\PFrmLib.dll
+E:\Cong_ty\Lap trinh ngoai\Gui Duc\Code Trai da phan quyen\soucre\PFrmDmvt2\bin\Debug\PFrmPND.dll
+E:\Cong_ty\Lap trinh ngoai\Gui Duc\Code Trai da phan quyen\soucre\PFrmDmvt2\bin\Debug\PFrmPrint.dll
+E:\Cong_ty\Lap trinh ngoai\Gui Duc\Code Trai da phan quyen\soucre\PFrmDmvt2\bin\Debug\PPhotography.dll
+E:\Cong_ty\Lap trinh ngoai\Gui Duc\Code Trai da phan quyen\soucre\PFrmDmvt2\bin\Debug\System.Data.SQLite.dll
+E:\Cong_ty\Lap trinh ngoai\Gui Duc\Code Trai da phan quyen\soucre\PFrmDmvt2\bin\Debug\Interop.VBIDE.dll
+E:\Cong_ty\Lap trinh ngoai\Gui Duc\Code Trai da phan quyen\soucre\PFrmDmvt2\bin\Debug\Interop.Excel.dll
+E:\Cong_ty\Lap trinh ngoai\Gui Duc\Code Trai da phan quyen\soucre\PFrmDmvt2\bin\Debug\PPhotography.xml
+E:\Cong_ty\Lap trinh ngoai\Gui Duc\Code Trai da phan quyen\soucre\PFrmDmvt2\bin\Debug\PFrmPND.pdb
+E:\Cong_ty\Lap trinh ngoai\Gui Duc\Code Trai da phan quyen\soucre\PFrmDmvt2\bin\Debug\PFrmPND.xml
+E:\Cong_ty\Lap trinh ngoai\Gui Duc\Code Trai da phan quyen\soucre\PFrmDmvt2\bin\Debug\hg3.xml
+E:\Cong_ty\Lap trinh ngoai\Gui Duc\Code Trai da phan quyen\soucre\PFrmDmvt2\bin\Debug\PFrmLib.xml
+E:\Cong_ty\Lap trinh ngoai\Gui Duc\Code Trai da phan quyen\soucre\PFrmDmvt2\bin\Debug\PFrmPrint.xml
+E:\Cong_ty\Lap trinh ngoai\Gui Duc\Code Trai da phan quyen\soucre\PFrmDmvt2\obj\Debug\ResolveAssemblyReference.cache
+E:\Cong_ty\Lap trinh ngoai\Gui Duc\Code Trai da phan quyen\soucre\PFrmDmvt2\obj\Debug\PFrmDmvt2.ctrItem.resources
+E:\Cong_ty\Lap trinh ngoai\Gui Duc\Code Trai da phan quyen\soucre\PFrmDmvt2\obj\Debug\PFrmDmvt2.FrmBarcode.resources
+E:\Cong_ty\Lap trinh ngoai\Gui Duc\Code Trai da phan quyen\soucre\PFrmDmvt2\obj\Debug\PFrmDmvt2.FrmConfig.resources
+E:\Cong_ty\Lap trinh ngoai\Gui Duc\Code Trai da phan quyen\soucre\PFrmDmvt2\obj\Debug\PFrmDmvt2.FrmCopy.resources
+E:\Cong_ty\Lap trinh ngoai\Gui Duc\Code Trai da phan quyen\soucre\PFrmDmvt2\obj\Debug\PFrmDmvt2.FrmGroup.resources
+E:\Cong_ty\Lap trinh ngoai\Gui Duc\Code Trai da phan quyen\soucre\PFrmDmvt2\obj\Debug\PFrmDmvt2.ctrProperty.resources
+E:\Cong_ty\Lap trinh ngoai\Gui Duc\Code Trai da phan quyen\soucre\PFrmDmvt2\obj\Debug\PFrmDmvt2.FrmTemSetting.resources
+E:\Cong_ty\Lap trinh ngoai\Gui Duc\Code Trai da phan quyen\soucre\PFrmDmvt2\obj\Debug\PFrmDmvt2.Resources.resources
+E:\Cong_ty\Lap trinh ngoai\Gui Duc\Code Trai da phan quyen\soucre\PFrmDmvt2\obj\Debug\PFrmDmvt2.vbproj.GenerateResource.Cache
+E:\Cong_ty\Lap trinh ngoai\Gui Duc\Code Trai da phan quyen\soucre\PFrmDmvt2\obj\Debug\PFrmDmvt2.dll
+E:\Cong_ty\Lap trinh ngoai\Gui Duc\Code Trai da phan quyen\soucre\PFrmDmvt2\obj\Debug\PFrmDmvt2.xml
+E:\Cong_ty\Lap trinh ngoai\Gui Duc\Code Trai da phan quyen\soucre\PFrmDmvt2\obj\Debug\PFrmDmvt2.pdb
+D:\Project 2014\MR DUC\Gold chuan\HiVi Gold Pro 2014\soucre\PFrmDmvt2\bin\Debug\PFrmDmvt2.dll
+D:\Project 2014\MR DUC\Gold chuan\HiVi Gold Pro 2014\soucre\PFrmDmvt2\bin\Debug\PFrmDmvt2.pdb
+D:\Project 2014\MR DUC\Gold chuan\HiVi Gold Pro 2014\soucre\PFrmDmvt2\bin\Debug\PFrmDmvt2.xml
+D:\Project 2014\MR DUC\Gold chuan\HiVi Gold Pro 2014\soucre\PFrmDmvt2\bin\Debug\hg3.dll
+D:\Project 2014\MR DUC\Gold chuan\HiVi Gold Pro 2014\soucre\PFrmDmvt2\bin\Debug\Hgbarcode.dll
+D:\Project 2014\MR DUC\Gold chuan\HiVi Gold Pro 2014\soucre\PFrmDmvt2\bin\Debug\PFrmPND.dll
+D:\Project 2014\MR DUC\Gold chuan\HiVi Gold Pro 2014\soucre\PFrmDmvt2\bin\Debug\PFrmPrint.dll
+D:\Project 2014\MR DUC\Gold chuan\HiVi Gold Pro 2014\soucre\PFrmDmvt2\bin\Debug\PPhotography.dll
+D:\Project 2014\MR DUC\Gold chuan\HiVi Gold Pro 2014\soucre\PFrmDmvt2\bin\Debug\System.Data.SQLite.dll
+D:\Project 2014\MR DUC\Gold chuan\HiVi Gold Pro 2014\soucre\PFrmDmvt2\bin\Debug\Interop.VBIDE.dll
+D:\Project 2014\MR DUC\Gold chuan\HiVi Gold Pro 2014\soucre\PFrmDmvt2\bin\Debug\Interop.Excel.dll
+D:\Project 2014\MR DUC\Gold chuan\HiVi Gold Pro 2014\soucre\PFrmDmvt2\bin\Debug\PPhotography.xml
+D:\Project 2014\MR DUC\Gold chuan\HiVi Gold Pro 2014\soucre\PFrmDmvt2\bin\Debug\PFrmPND.pdb
+D:\Project 2014\MR DUC\Gold chuan\HiVi Gold Pro 2014\soucre\PFrmDmvt2\bin\Debug\PFrmPND.xml
+D:\Project 2014\MR DUC\Gold chuan\HiVi Gold Pro 2014\soucre\PFrmDmvt2\bin\Debug\hg3.pdb
+D:\Project 2014\MR DUC\Gold chuan\HiVi Gold Pro 2014\soucre\PFrmDmvt2\bin\Debug\hg3.xml
+D:\Project 2014\MR DUC\Gold chuan\HiVi Gold Pro 2014\soucre\PFrmDmvt2\bin\Debug\PFrmLib.xml
+D:\Project 2014\MR DUC\Gold chuan\HiVi Gold Pro 2014\soucre\PFrmDmvt2\bin\Debug\PFrmPrint.pdb
+D:\Project 2014\MR DUC\Gold chuan\HiVi Gold Pro 2014\soucre\PFrmDmvt2\bin\Debug\PFrmPrint.xml
+D:\Project 2014\MR DUC\Gold chuan\HiVi Gold Pro 2014\soucre\PFrmDmvt2\obj\Debug\ResolveAssemblyReference.cache
+D:\Project 2014\MR DUC\Gold chuan\HiVi Gold Pro 2014\soucre\PFrmDmvt2\obj\Debug\PFrmDmvt2.ctrItem.resources
+D:\Project 2014\MR DUC\Gold chuan\HiVi Gold Pro 2014\soucre\PFrmDmvt2\obj\Debug\PFrmDmvt2.FrmBarcode.resources
+D:\Project 2014\MR DUC\Gold chuan\HiVi Gold Pro 2014\soucre\PFrmDmvt2\obj\Debug\PFrmDmvt2.FrmConfig.resources
+D:\Project 2014\MR DUC\Gold chuan\HiVi Gold Pro 2014\soucre\PFrmDmvt2\obj\Debug\PFrmDmvt2.FrmCopy.resources
+D:\Project 2014\MR DUC\Gold chuan\HiVi Gold Pro 2014\soucre\PFrmDmvt2\obj\Debug\PFrmDmvt2.FrmGroup.resources
+D:\Project 2014\MR DUC\Gold chuan\HiVi Gold Pro 2014\soucre\PFrmDmvt2\obj\Debug\PFrmDmvt2.ctrProperty.resources
+D:\Project 2014\MR DUC\Gold chuan\HiVi Gold Pro 2014\soucre\PFrmDmvt2\obj\Debug\PFrmDmvt2.FrmTemSetting.resources
+D:\Project 2014\MR DUC\Gold chuan\HiVi Gold Pro 2014\soucre\PFrmDmvt2\obj\Debug\PFrmDmvt2.Resources.resources
+D:\Project 2014\MR DUC\Gold chuan\HiVi Gold Pro 2014\soucre\PFrmDmvt2\obj\Debug\PFrmDmvt2.vbproj.GenerateResource.Cache
+D:\Project 2014\MR DUC\Gold chuan\HiVi Gold Pro 2014\soucre\PFrmDmvt2\obj\Debug\PFrmDmvt2.dll
+D:\Project 2014\MR DUC\Gold chuan\HiVi Gold Pro 2014\soucre\PFrmDmvt2\obj\Debug\PFrmDmvt2.xml
+D:\Project 2014\MR DUC\Gold chuan\HiVi Gold Pro 2014\soucre\PFrmDmvt2\obj\Debug\PFrmDmvt2.pdb
+C:\Users\This PC\Downloads\PFrmDmvt2\obj\Debug\PFrmDmvt2.vbproj.AssemblyReference.cache
+C:\Users\This PC\Downloads\PFrmDmvt2\obj\Debug\PFrmDmvt2.ctrItem.resources
+C:\Users\This PC\Downloads\PFrmDmvt2\obj\Debug\PFrmDmvt2.FrmBarcode.resources
+C:\Users\This PC\Downloads\PFrmDmvt2\obj\Debug\PFrmDmvt2.FrmChonMayIn.resources
+C:\Users\This PC\Downloads\PFrmDmvt2\obj\Debug\PFrmDmvt2.FrmConfig.resources
+C:\Users\This PC\Downloads\PFrmDmvt2\obj\Debug\PFrmDmvt2.FrmCopy.resources
+C:\Users\This PC\Downloads\PFrmDmvt2\obj\Debug\PFrmDmvt2.FrmGroup.resources
+C:\Users\This PC\Downloads\PFrmDmvt2\obj\Debug\PFrmDmvt2.ctrProperty.resources
+C:\Users\This PC\Downloads\PFrmDmvt2\obj\Debug\PFrmDmvt2.FrmTemSetting.resources
+C:\Users\This PC\Downloads\PFrmDmvt2\obj\Debug\PFrmDmvt2.Resources.resources
+C:\Users\This PC\Downloads\PFrmDmvt2\obj\Debug\PFrmDmvt2.vbproj.GenerateResource.cache
+C:\Users\This PC\Downloads\PFrmDmvt2\obj\Debug\PFrmDmvt2.vbproj.CoreCompileInputs.cache
+C:\Users\This PC\Downloads\PFrmDmvt2\obj\Debug\PFrmDmvt2.dll
+C:\Users\This PC\Downloads\PFrmDmvt2\obj\Debug\PFrmDmvt2.xml
+C:\Users\This PC\Downloads\PFrmDmvt2\obj\Debug\PFrmDmvt2.pdb
+C:\Users\This PC\Downloads\PFrmDmvt2\bin\Debug\PFrmDmvt2.dll
+C:\Users\This PC\Downloads\PFrmDmvt2\bin\Debug\PFrmDmvt2.pdb
+C:\Users\This PC\Downloads\PFrmDmvt2\bin\Debug\PFrmDmvt2.xml
+C:\Users\This PC\Downloads\PFrmDmvt2\bin\Debug\QRCoder.dll
+C:\Users\This PC\Downloads\PFrmDmvt2\bin\Debug\Interop.Excel.dll
+C:\Users\This PC\Downloads\PFrmDmvt2\bin\Debug\PFrmLib.dll
+C:\Users\This PC\Downloads\PFrmDmvt2\bin\Debug\Interop.VBIDE.dll
+C:\Users\This PC\Downloads\PFrmDmvt2\bin\Debug\hg3.pdb
+C:\Users\This PC\Downloads\PFrmDmvt2\bin\Debug\hg3.xml
+C:\Users\This PC\Downloads\PFrmDmvt2\bin\Debug\PFrmPND.pdb
+C:\Users\This PC\Downloads\PFrmDmvt2\bin\Debug\PFrmPND.xml
+C:\Users\This PC\Downloads\PFrmDmvt2\bin\Debug\PFrmPrint.pdb
+C:\Users\This PC\Downloads\PFrmDmvt2\bin\Debug\PFrmPrint.xml
+C:\Users\This PC\Downloads\PFrmDmvt2\bin\Debug\PPhotography.xml
+C:\Users\This PC\Downloads\PFrmDmvt2\bin\Debug\PFrmLib.xml
+C:\Users\This PC\Downloads\PFrmDmvt2\obj\Debug\PFrmDmvt2.vbproj.Up2Date
+E:\code dmvt2\PFrmDmvt2\obj\Debug\PFrmDmvt2.dll
+E:\code dmvt2\PFrmDmvt2\obj\Debug\PFrmDmvt2.xml
+E:\code dmvt2\PFrmDmvt2\obj\Debug\PFrmDmvt2.pdb
+D:\code dmvt2\code dmvt2\PFrmDmvt2\obj\Debug\PFrmDmvt2.vbproj.AssemblyReference.cache
+D:\code dmvt2\code dmvt2\PFrmDmvt2\obj\Debug\PFrmDmvt2.ctrItem.resources
+D:\code dmvt2\code dmvt2\PFrmDmvt2\obj\Debug\PFrmDmvt2.FrmBarcode.resources
+D:\code dmvt2\code dmvt2\PFrmDmvt2\obj\Debug\PFrmDmvt2.FrmChonMayIn.resources
+D:\code dmvt2\code dmvt2\PFrmDmvt2\obj\Debug\PFrmDmvt2.FrmConfig.resources
+D:\code dmvt2\code dmvt2\PFrmDmvt2\obj\Debug\PFrmDmvt2.FrmCopy.resources
+D:\code dmvt2\code dmvt2\PFrmDmvt2\obj\Debug\PFrmDmvt2.FrmGroup.resources
+D:\code dmvt2\code dmvt2\PFrmDmvt2\obj\Debug\PFrmDmvt2.ctrProperty.resources
+D:\code dmvt2\code dmvt2\PFrmDmvt2\obj\Debug\PFrmDmvt2.FrmTemSetting.resources
+D:\code dmvt2\code dmvt2\PFrmDmvt2\obj\Debug\PFrmDmvt2.FrmCap.resources
+D:\code dmvt2\code dmvt2\PFrmDmvt2\obj\Debug\PFrmDmvt2.Resources.resources
+D:\code dmvt2\code dmvt2\PFrmDmvt2\obj\Debug\PFrmDmvt2.vbproj.GenerateResource.cache
+D:\code dmvt2\code dmvt2\PFrmDmvt2\obj\Debug\PFrmDmvt2.vbproj.CoreCompileInputs.cache
+D:\code dmvt2\code dmvt2\PFrmDmvt2\obj\Debug\PFrmDmvt2.dll
+D:\code dmvt2\code dmvt2\PFrmDmvt2\obj\Debug\PFrmDmvt2.xml
+D:\code dmvt2\code dmvt2\PFrmDmvt2\obj\Debug\PFrmDmvt2.pdb
+D:\code dmvt2\code dmvt2\PFrmDmvt2\bin\Debug\PFrmDmvt2.dll
+D:\code dmvt2\code dmvt2\PFrmDmvt2\bin\Debug\PFrmDmvt2.pdb
+D:\code dmvt2\code dmvt2\PFrmDmvt2\bin\Debug\PFrmDmvt2.xml
+D:\code dmvt2\code dmvt2\PFrmDmvt2\bin\Debug\AForge.dll
+D:\code dmvt2\code dmvt2\PFrmDmvt2\bin\Debug\AForge.Video.DirectShow.dll
+D:\code dmvt2\code dmvt2\PFrmDmvt2\bin\Debug\AForge.Video.dll
+D:\code dmvt2\code dmvt2\PFrmDmvt2\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+D:\code dmvt2\code dmvt2\PFrmDmvt2\bin\Debug\CrystalDecisions.ReportSource.dll
+D:\code dmvt2\code dmvt2\PFrmDmvt2\bin\Debug\CrystalDecisions.Shared.dll
+D:\code dmvt2\code dmvt2\PFrmDmvt2\bin\Debug\CrystalDecisions.Windows.Forms.dll
+D:\code dmvt2\code dmvt2\PFrmDmvt2\bin\Debug\hg3.dll
+D:\code dmvt2\code dmvt2\PFrmDmvt2\bin\Debug\Hgbarcode.dll
+D:\code dmvt2\code dmvt2\PFrmDmvt2\bin\Debug\Interop.BarTender.dll
+D:\code dmvt2\code dmvt2\PFrmDmvt2\bin\Debug\Microsoft.Office.Interop.Excel.dll
+D:\code dmvt2\code dmvt2\PFrmDmvt2\bin\Debug\PFrmPND.dll
+D:\code dmvt2\code dmvt2\PFrmDmvt2\bin\Debug\PFrmPrint.dll
+D:\code dmvt2\code dmvt2\PFrmDmvt2\bin\Debug\PPhotography.dll
+D:\code dmvt2\code dmvt2\PFrmDmvt2\bin\Debug\QRCoder.dll
+D:\code dmvt2\code dmvt2\PFrmDmvt2\bin\Debug\System.Data.SQLite.dll
+D:\code dmvt2\code dmvt2\PFrmDmvt2\bin\Debug\Interop.Excel.dll
+D:\code dmvt2\code dmvt2\PFrmDmvt2\bin\Debug\PFrmLib.dll
+D:\code dmvt2\code dmvt2\PFrmDmvt2\bin\Debug\Interop.VBIDE.dll
+D:\code dmvt2\code dmvt2\PFrmDmvt2\bin\Debug\CrystalDecisions.CrystalReports.Engine.xml
+D:\code dmvt2\code dmvt2\PFrmDmvt2\bin\Debug\CrystalDecisions.ReportSource.xml
+D:\code dmvt2\code dmvt2\PFrmDmvt2\bin\Debug\CrystalDecisions.Shared.xml
+D:\code dmvt2\code dmvt2\PFrmDmvt2\bin\Debug\CrystalDecisions.Windows.Forms.xml
+D:\code dmvt2\code dmvt2\PFrmDmvt2\bin\Debug\hg3.pdb
+D:\code dmvt2\code dmvt2\PFrmDmvt2\bin\Debug\hg3.xml
+D:\code dmvt2\code dmvt2\PFrmDmvt2\bin\Debug\PFrmPND.pdb
+D:\code dmvt2\code dmvt2\PFrmDmvt2\bin\Debug\PFrmPND.xml
+D:\code dmvt2\code dmvt2\PFrmDmvt2\bin\Debug\PFrmPrint.pdb
+D:\code dmvt2\code dmvt2\PFrmDmvt2\bin\Debug\PFrmPrint.xml
+D:\code dmvt2\code dmvt2\PFrmDmvt2\bin\Debug\PPhotography.xml
+D:\code dmvt2\code dmvt2\PFrmDmvt2\bin\Debug\PFrmLib.pdb
+D:\code dmvt2\code dmvt2\PFrmDmvt2\bin\Debug\PFrmLib.xml
+D:\code dmvt2\code dmvt2\PFrmDmvt2\obj\Debug\PFrmDmvt2.vbproj.Up2Date
+D:\Project Manager\hivi-gold\sources\PFrmDmvt2\obj\Debug\PFrmDmvt2.vbprojResolveAssemblyReference.cache
+D:\Project Manager\hivi-gold\sources\PFrmDmvt2\obj\Debug\PFrmDmvt2.dll
+D:\Project Manager\hivi-gold\sources\PFrmDmvt2\obj\Debug\PFrmDmvt2.xml
+D:\Project Manager\hivi-gold\sources\PFrmDmvt2\obj\Debug\PFrmDmvt2.pdb
+D:\Project Manager\hivi-gold\sources\PFrmDmvt2\bin\Debug\PFrmDmvt2.dll
+D:\Project Manager\hivi-gold\sources\PFrmDmvt2\bin\Debug\PFrmDmvt2.pdb
+D:\Project Manager\hivi-gold\sources\PFrmDmvt2\bin\Debug\PFrmDmvt2.xml
+D:\Project Manager\hivi-gold\sources\PFrmDmvt2\bin\Debug\AForge.dll
+D:\Project Manager\hivi-gold\sources\PFrmDmvt2\bin\Debug\AForge.Video.DirectShow.dll
+D:\Project Manager\hivi-gold\sources\PFrmDmvt2\bin\Debug\AForge.Video.dll
+D:\Project Manager\hivi-gold\sources\PFrmDmvt2\bin\Debug\FreeMemory.dll
+D:\Project Manager\hivi-gold\sources\PFrmDmvt2\bin\Debug\hg3.dll
+D:\Project Manager\hivi-gold\sources\PFrmDmvt2\bin\Debug\Hgbarcode.dll
+D:\Project Manager\hivi-gold\sources\PFrmDmvt2\bin\Debug\Interop.BarTender.dll
+D:\Project Manager\hivi-gold\sources\PFrmDmvt2\bin\Debug\PFrmPND.dll
+D:\Project Manager\hivi-gold\sources\PFrmDmvt2\bin\Debug\PFrmPrint.dll
+D:\Project Manager\hivi-gold\sources\PFrmDmvt2\bin\Debug\PPhotography.dll
+D:\Project Manager\hivi-gold\sources\PFrmDmvt2\bin\Debug\QRCoder.dll
+D:\Project Manager\hivi-gold\sources\PFrmDmvt2\bin\Debug\System.Data.SQLite.dll
+D:\Project Manager\hivi-gold\sources\PFrmDmvt2\bin\Debug\Interop.Excel.dll
+D:\Project Manager\hivi-gold\sources\PFrmDmvt2\bin\Debug\PFrmLib.dll
+D:\Project Manager\hivi-gold\sources\PFrmDmvt2\bin\Debug\Interop.VBIDE.dll
+D:\Project Manager\hivi-gold\sources\PFrmDmvt2\bin\Debug\hg3.pdb
+D:\Project Manager\hivi-gold\sources\PFrmDmvt2\bin\Debug\hg3.xml
+D:\Project Manager\hivi-gold\sources\PFrmDmvt2\bin\Debug\PFrmPND.pdb
+D:\Project Manager\hivi-gold\sources\PFrmDmvt2\bin\Debug\PFrmPND.xml
+D:\Project Manager\hivi-gold\sources\PFrmDmvt2\bin\Debug\PFrmPrint.pdb
+D:\Project Manager\hivi-gold\sources\PFrmDmvt2\bin\Debug\PFrmPrint.xml
+D:\Project Manager\hivi-gold\sources\PFrmDmvt2\bin\Debug\PPhotography.xml
+D:\Project Manager\hivi-gold\sources\PFrmDmvt2\bin\Debug\QRCoder.xml
+D:\Project Manager\hivi-gold\sources\PFrmDmvt2\bin\Debug\PFrmLib.pdb
+D:\Project Manager\hivi-gold\sources\PFrmDmvt2\bin\Debug\PFrmLib.xml
+D:\Project Manager\hivi-gold\sources\PFrmDmvt2\obj\Debug\PFrmDmvt2.ctrItem.resources
+D:\Project Manager\hivi-gold\sources\PFrmDmvt2\obj\Debug\PFrmDmvt2.FrmBarcode.resources
+D:\Project Manager\hivi-gold\sources\PFrmDmvt2\obj\Debug\PFrmDmvt2.FrmChonMayIn.resources
+D:\Project Manager\hivi-gold\sources\PFrmDmvt2\obj\Debug\PFrmDmvt2.FrmConfig.resources
+D:\Project Manager\hivi-gold\sources\PFrmDmvt2\obj\Debug\PFrmDmvt2.FrmCopy.resources
+D:\Project Manager\hivi-gold\sources\PFrmDmvt2\obj\Debug\PFrmDmvt2.FrmGroup.resources
+D:\Project Manager\hivi-gold\sources\PFrmDmvt2\obj\Debug\PFrmDmvt2.ctrProperty.resources
+D:\Project Manager\hivi-gold\sources\PFrmDmvt2\obj\Debug\PFrmDmvt2.FrmTemSetting.resources
+D:\Project Manager\hivi-gold\sources\PFrmDmvt2\obj\Debug\PFrmDmvt2.FrmCap.resources
+D:\Project Manager\hivi-gold\sources\PFrmDmvt2\obj\Debug\PFrmDmvt2.Resources.resources
+D:\Project Manager\hivi-gold\sources\PFrmDmvt2\obj\Debug\PFrmDmvt2.vbproj.GenerateResource.Cache

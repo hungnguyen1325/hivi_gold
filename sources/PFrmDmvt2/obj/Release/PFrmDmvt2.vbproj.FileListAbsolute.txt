@@ -1,0 +1,484 @@
+E:\Mr Thuan\Product\HiVi Gold Pro\Mr Dat\mr-dat\HiVi Gold Pro -Small\app\PFrmDmvt2.dll
+E:\Mr Thuan\Product\HiVi Gold Pro\Mr Dat\mr-dat\HiVi Gold Pro -Small\app\PFrmDmvt2.pdb
+E:\Mr Thuan\Product\HiVi Gold Pro\Mr Dat\mr-dat\HiVi Gold Pro -Small\app\PFrmDmvt2.xml
+E:\Mr Thuan\Product\HiVi Gold Pro\Mr Dat\mr-dat\HiVi Gold Pro -Small\soucre\PFrmDmvt2\obj\Release\ResolveAssemblyReference.cache
+E:\Mr Thuan\Product\HiVi Gold Pro\Mr Dat\mr-dat\HiVi Gold Pro -Small\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.ctrItem.resources
+E:\Mr Thuan\Product\HiVi Gold Pro\Mr Dat\mr-dat\HiVi Gold Pro -Small\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmBarcode.resources
+E:\Mr Thuan\Product\HiVi Gold Pro\Mr Dat\mr-dat\HiVi Gold Pro -Small\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmConfig.resources
+E:\Mr Thuan\Product\HiVi Gold Pro\Mr Dat\mr-dat\HiVi Gold Pro -Small\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmCopy.resources
+E:\Mr Thuan\Product\HiVi Gold Pro\Mr Dat\mr-dat\HiVi Gold Pro -Small\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmGroup.resources
+E:\Mr Thuan\Product\HiVi Gold Pro\Mr Dat\mr-dat\HiVi Gold Pro -Small\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.ctrProperty.resources
+E:\Mr Thuan\Product\HiVi Gold Pro\Mr Dat\mr-dat\HiVi Gold Pro -Small\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmTemSetting.resources
+E:\Mr Thuan\Product\HiVi Gold Pro\Mr Dat\mr-dat\HiVi Gold Pro -Small\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.Resources.resources
+E:\Mr Thuan\Product\HiVi Gold Pro\Mr Dat\mr-dat\HiVi Gold Pro -Small\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.vbproj.GenerateResource.Cache
+E:\Mr Thuan\Product\HiVi Gold Pro\Mr Dat\mr-dat\HiVi Gold Pro -Small\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.dll
+E:\Mr Thuan\Product\HiVi Gold Pro\Mr Dat\mr-dat\HiVi Gold Pro -Small\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.xml
+E:\Mr Thuan\Product\HiVi Gold Pro\Mr Dat\mr-dat\HiVi Gold Pro -Small\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.pdb
+E:\Product\HiViGoldPro\Mr Dat\HiVi Gold Pro -Small\app\PFrmDmvt2.dll
+E:\Product\HiViGoldPro\Mr Dat\HiVi Gold Pro -Small\soucre\PFrmDmvt2\obj\Release\ResolveAssemblyReference.cache
+E:\Product\HiViGoldPro\Mr Dat\HiVi Gold Pro -Small\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.ctrItem.resources
+E:\Product\HiViGoldPro\Mr Dat\HiVi Gold Pro -Small\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmBarcode.resources
+E:\Product\HiViGoldPro\Mr Dat\HiVi Gold Pro -Small\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmConfig.resources
+E:\Product\HiViGoldPro\Mr Dat\HiVi Gold Pro -Small\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmCopy.resources
+E:\Product\HiViGoldPro\Mr Dat\HiVi Gold Pro -Small\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmGroup.resources
+E:\Product\HiViGoldPro\Mr Dat\HiVi Gold Pro -Small\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.ctrProperty.resources
+E:\Product\HiViGoldPro\Mr Dat\HiVi Gold Pro -Small\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmTemSetting.resources
+E:\Product\HiViGoldPro\Mr Dat\HiVi Gold Pro -Small\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.Resources.resources
+E:\Product\HiViGoldPro\Mr Dat\HiVi Gold Pro -Small\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.vbproj.GenerateResource.Cache
+E:\Product\HiViGoldPro\Mr Dat\HiVi Gold Pro -Small\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.dll
+E:\Product\HiViGoldPro\Mr Dat\HiVi Gold Pro -Small\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.xml
+E:\Product\HiViGoldPro\Mr Dat\HiVi Gold Pro -Small\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.pdb
+E:\Product\HiViGoldPro\Mr Dat\HiVi Gold Pro -Small\app\PFrmDmvt2.pdb
+E:\Product\HiViGoldPro\Mr Dat\HiVi Gold Pro -Small\app\PFrmDmvt2.xml
+H:\Code moi nhat HiViGoldPro2013\app\PFrmDmvt2.dll
+H:\Code moi nhat HiViGoldPro2013\app\PFrmDmvt2.pdb
+H:\Code moi nhat HiViGoldPro2013\app\PFrmDmvt2.xml
+H:\Code moi nhat HiViGoldPro2013\soucre\PFrmDmvt2\obj\Release\ResolveAssemblyReference.cache
+H:\Code moi nhat HiViGoldPro2013\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.ctrItem.resources
+H:\Code moi nhat HiViGoldPro2013\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmBarcode.resources
+H:\Code moi nhat HiViGoldPro2013\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmConfig.resources
+H:\Code moi nhat HiViGoldPro2013\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmCopy.resources
+H:\Code moi nhat HiViGoldPro2013\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmGroup.resources
+H:\Code moi nhat HiViGoldPro2013\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.ctrProperty.resources
+H:\Code moi nhat HiViGoldPro2013\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmTemSetting.resources
+H:\Code moi nhat HiViGoldPro2013\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.Resources.resources
+H:\Code moi nhat HiViGoldPro2013\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.vbproj.GenerateResource.Cache
+H:\Code moi nhat HiViGoldPro2013\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.dll
+H:\Code moi nhat HiViGoldPro2013\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.xml
+H:\Code moi nhat HiViGoldPro2013\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.pdb
+E:\Project\Hivi\HiVi Gold Pro\app\PFrmDmvt2.dll
+E:\Project\Hivi\HiVi Gold Pro\soucre\PFrmDmvt2\obj\Release\ResolveAssemblyReference.cache
+E:\Project\Hivi\HiVi Gold Pro\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.ctrItem.resources
+E:\Project\Hivi\HiVi Gold Pro\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmBarcode.resources
+E:\Project\Hivi\HiVi Gold Pro\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmConfig.resources
+E:\Project\Hivi\HiVi Gold Pro\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmCopy.resources
+E:\Project\Hivi\HiVi Gold Pro\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmGroup.resources
+E:\Project\Hivi\HiVi Gold Pro\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.ctrProperty.resources
+E:\Project\Hivi\HiVi Gold Pro\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmTemSetting.resources
+E:\Project\Hivi\HiVi Gold Pro\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.Resources.resources
+E:\Project\Hivi\HiVi Gold Pro\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.vbproj.GenerateResource.Cache
+E:\Project\Hivi\HiVi Gold Pro\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.dll
+E:\Project\Hivi\HiVi Gold Pro\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.xml
+E:\Project\Hivi\HiVi Gold Pro\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.pdb
+E:\Project\Hivi\HiVi Gold Pro\app\PFrmDmvt2.pdb
+E:\Project\Hivi\HiVi Gold Pro\app\PFrmDmvt2.xml
+E:\Cong_ty\Lap trinh ngoai\Gui Duc\Code Trai da phan quyen\app\PFrmDmvt2.dll
+E:\Cong_ty\Lap trinh ngoai\Gui Duc\Code Trai da phan quyen\app\PFrmDmvt2.pdb
+E:\Cong_ty\Lap trinh ngoai\Gui Duc\Code Trai da phan quyen\app\PFrmDmvt2.xml
+E:\Cong_ty\Lap trinh ngoai\Gui Duc\Code Trai da phan quyen\soucre\PFrmDmvt2\obj\Release\ResolveAssemblyReference.cache
+E:\Cong_ty\Lap trinh ngoai\Gui Duc\Code Trai da phan quyen\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.ctrItem.resources
+E:\Cong_ty\Lap trinh ngoai\Gui Duc\Code Trai da phan quyen\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmBarcode.resources
+E:\Cong_ty\Lap trinh ngoai\Gui Duc\Code Trai da phan quyen\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmConfig.resources
+E:\Cong_ty\Lap trinh ngoai\Gui Duc\Code Trai da phan quyen\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmCopy.resources
+E:\Cong_ty\Lap trinh ngoai\Gui Duc\Code Trai da phan quyen\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmGroup.resources
+E:\Cong_ty\Lap trinh ngoai\Gui Duc\Code Trai da phan quyen\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.ctrProperty.resources
+E:\Cong_ty\Lap trinh ngoai\Gui Duc\Code Trai da phan quyen\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmTemSetting.resources
+E:\Cong_ty\Lap trinh ngoai\Gui Duc\Code Trai da phan quyen\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.Resources.resources
+E:\Cong_ty\Lap trinh ngoai\Gui Duc\Code Trai da phan quyen\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.vbproj.GenerateResource.Cache
+E:\Cong_ty\Lap trinh ngoai\Gui Duc\Code Trai da phan quyen\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.dll
+E:\Cong_ty\Lap trinh ngoai\Gui Duc\Code Trai da phan quyen\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.xml
+E:\Cong_ty\Lap trinh ngoai\Gui Duc\Code Trai da phan quyen\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.pdb
+E:\Cong_ty\Lap trinh ngoai\Gui Duc\HiVi Gold Pro 2014\app\PFrmDmvt2.dll
+E:\Cong_ty\Lap trinh ngoai\Gui Duc\HiVi Gold Pro 2014\app\PFrmDmvt2.pdb
+E:\Cong_ty\Lap trinh ngoai\Gui Duc\HiVi Gold Pro 2014\app\PFrmDmvt2.xml
+E:\Cong_ty\Lap trinh ngoai\Gui Duc\HiVi Gold Pro 2014\soucre\PFrmDmvt2\obj\Release\ResolveAssemblyReference.cache
+E:\Cong_ty\Lap trinh ngoai\Gui Duc\HiVi Gold Pro 2014\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.ctrItem.resources
+E:\Cong_ty\Lap trinh ngoai\Gui Duc\HiVi Gold Pro 2014\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmBarcode.resources
+E:\Cong_ty\Lap trinh ngoai\Gui Duc\HiVi Gold Pro 2014\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmConfig.resources
+E:\Cong_ty\Lap trinh ngoai\Gui Duc\HiVi Gold Pro 2014\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmCopy.resources
+E:\Cong_ty\Lap trinh ngoai\Gui Duc\HiVi Gold Pro 2014\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmGroup.resources
+E:\Cong_ty\Lap trinh ngoai\Gui Duc\HiVi Gold Pro 2014\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.ctrProperty.resources
+E:\Cong_ty\Lap trinh ngoai\Gui Duc\HiVi Gold Pro 2014\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmTemSetting.resources
+E:\Cong_ty\Lap trinh ngoai\Gui Duc\HiVi Gold Pro 2014\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.Resources.resources
+E:\Cong_ty\Lap trinh ngoai\Gui Duc\HiVi Gold Pro 2014\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.vbproj.GenerateResource.Cache
+E:\Cong_ty\Lap trinh ngoai\Gui Duc\HiVi Gold Pro 2014\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.dll
+E:\Cong_ty\Lap trinh ngoai\Gui Duc\HiVi Gold Pro 2014\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.xml
+E:\Cong_ty\Lap trinh ngoai\Gui Duc\HiVi Gold Pro 2014\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.pdb
+D:\Project 2014\MR DUC\Gold chuan\HiVi Gold Pro 2014\app\PFrmDmvt2.dll
+D:\Project 2014\MR DUC\Gold chuan\HiVi Gold Pro 2014\app\PFrmDmvt2.pdb
+D:\Project 2014\MR DUC\Gold chuan\HiVi Gold Pro 2014\app\PFrmDmvt2.xml
+D:\Project 2014\MR DUC\Gold chuan\HiVi Gold Pro 2014\soucre\PFrmDmvt2\obj\Release\ResolveAssemblyReference.cache
+D:\Project 2014\MR DUC\Gold chuan\HiVi Gold Pro 2014\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.ctrItem.resources
+D:\Project 2014\MR DUC\Gold chuan\HiVi Gold Pro 2014\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmBarcode.resources
+D:\Project 2014\MR DUC\Gold chuan\HiVi Gold Pro 2014\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmConfig.resources
+D:\Project 2014\MR DUC\Gold chuan\HiVi Gold Pro 2014\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmCopy.resources
+D:\Project 2014\MR DUC\Gold chuan\HiVi Gold Pro 2014\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmGroup.resources
+D:\Project 2014\MR DUC\Gold chuan\HiVi Gold Pro 2014\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.ctrProperty.resources
+D:\Project 2014\MR DUC\Gold chuan\HiVi Gold Pro 2014\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmTemSetting.resources
+D:\Project 2014\MR DUC\Gold chuan\HiVi Gold Pro 2014\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.Resources.resources
+D:\Project 2014\MR DUC\Gold chuan\HiVi Gold Pro 2014\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.vbproj.GenerateResource.Cache
+D:\Project 2014\MR DUC\Gold chuan\HiVi Gold Pro 2014\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.dll
+D:\Project 2014\MR DUC\Gold chuan\HiVi Gold Pro 2014\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.xml
+D:\Project 2014\MR DUC\Gold chuan\HiVi Gold Pro 2014\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.pdb
+D:\Project 2014\MR DUC\HiVi Gold Pro 2014\soucre\PFrmDmvt2\obj\Release\ResolveAssemblyReference.cache
+D:\Project 2014\MR DUC\HiVi Gold Pro 2014\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.ctrItem.resources
+D:\Project 2014\MR DUC\HiVi Gold Pro 2014\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmBarcode.resources
+D:\Project 2014\MR DUC\HiVi Gold Pro 2014\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmConfig.resources
+D:\Project 2014\MR DUC\HiVi Gold Pro 2014\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmCopy.resources
+D:\Project 2014\MR DUC\HiVi Gold Pro 2014\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmGroup.resources
+D:\Project 2014\MR DUC\HiVi Gold Pro 2014\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.ctrProperty.resources
+D:\Project 2014\MR DUC\HiVi Gold Pro 2014\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmTemSetting.resources
+D:\Project 2014\MR DUC\HiVi Gold Pro 2014\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.Resources.resources
+D:\Project 2014\MR DUC\HiVi Gold Pro 2014\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.vbproj.GenerateResource.Cache
+D:\Project 2014\MR DUC\HiVi Gold Pro 2014\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.dll
+D:\Project 2014\MR DUC\HiVi Gold Pro 2014\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.xml
+D:\Project 2014\MR DUC\HiVi Gold Pro 2014\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.pdb
+E:\Cong_ty\PRODUCT\2014\CHUAN 2014\HiVi Gold Pro 2014 New\app\PFrmDmvt2.dll
+E:\Cong_ty\PRODUCT\2014\CHUAN 2014\HiVi Gold Pro 2014 New\app\PFrmDmvt2.pdb
+E:\Cong_ty\PRODUCT\2014\CHUAN 2014\HiVi Gold Pro 2014 New\app\PFrmDmvt2.xml
+E:\Cong_ty\PRODUCT\2014\CHUAN 2014\HiVi Gold Pro 2014 New\soucre\PFrmDmvt2\obj\Release\ResolveAssemblyReference.cache
+E:\Cong_ty\PRODUCT\2014\CHUAN 2014\HiVi Gold Pro 2014 New\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.ctrItem.resources
+E:\Cong_ty\PRODUCT\2014\CHUAN 2014\HiVi Gold Pro 2014 New\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmBarcode.resources
+E:\Cong_ty\PRODUCT\2014\CHUAN 2014\HiVi Gold Pro 2014 New\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmConfig.resources
+E:\Cong_ty\PRODUCT\2014\CHUAN 2014\HiVi Gold Pro 2014 New\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmCopy.resources
+E:\Cong_ty\PRODUCT\2014\CHUAN 2014\HiVi Gold Pro 2014 New\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmGroup.resources
+E:\Cong_ty\PRODUCT\2014\CHUAN 2014\HiVi Gold Pro 2014 New\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.ctrProperty.resources
+E:\Cong_ty\PRODUCT\2014\CHUAN 2014\HiVi Gold Pro 2014 New\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmTemSetting.resources
+E:\Cong_ty\PRODUCT\2014\CHUAN 2014\HiVi Gold Pro 2014 New\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.Resources.resources
+E:\Cong_ty\PRODUCT\2014\CHUAN 2014\HiVi Gold Pro 2014 New\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.vbproj.GenerateResource.Cache
+E:\Cong_ty\PRODUCT\2014\CHUAN 2014\HiVi Gold Pro 2014 New\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.dll
+E:\Cong_ty\PRODUCT\2014\CHUAN 2014\HiVi Gold Pro 2014 New\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.xml
+E:\Cong_ty\PRODUCT\2014\CHUAN 2014\HiVi Gold Pro 2014 New\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.pdb
+D:\0000Cong ty\project\2015\HiVi Gold Pro\HiVi Gold Quang Hanh_HaiPhong\HiVi Gold Pro 2014 V2 20141030\app\PFrmDmvt2.dll
+D:\0000Cong ty\project\2015\HiVi Gold Pro\HiVi Gold Quang Hanh_HaiPhong\HiVi Gold Pro 2014 V2 20141030\app\PFrmDmvt2.pdb
+D:\0000Cong ty\project\2015\HiVi Gold Pro\HiVi Gold Quang Hanh_HaiPhong\HiVi Gold Pro 2014 V2 20141030\app\PFrmDmvt2.xml
+D:\0000Cong ty\project\2015\HiVi Gold Pro\HiVi Gold Quang Hanh_HaiPhong\HiVi Gold Pro 2014 V2 20141030\soucre\PFrmDmvt2\obj\Release\ResolveAssemblyReference.cache
+D:\0000Cong ty\project\2015\HiVi Gold Pro\HiVi Gold Quang Hanh_HaiPhong\HiVi Gold Pro 2014 V2 20141030\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.ctrItem.resources
+D:\0000Cong ty\project\2015\HiVi Gold Pro\HiVi Gold Quang Hanh_HaiPhong\HiVi Gold Pro 2014 V2 20141030\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmBarcode.resources
+D:\0000Cong ty\project\2015\HiVi Gold Pro\HiVi Gold Quang Hanh_HaiPhong\HiVi Gold Pro 2014 V2 20141030\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmConfig.resources
+D:\0000Cong ty\project\2015\HiVi Gold Pro\HiVi Gold Quang Hanh_HaiPhong\HiVi Gold Pro 2014 V2 20141030\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmCopy.resources
+D:\0000Cong ty\project\2015\HiVi Gold Pro\HiVi Gold Quang Hanh_HaiPhong\HiVi Gold Pro 2014 V2 20141030\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmGroup.resources
+D:\0000Cong ty\project\2015\HiVi Gold Pro\HiVi Gold Quang Hanh_HaiPhong\HiVi Gold Pro 2014 V2 20141030\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.ctrProperty.resources
+D:\0000Cong ty\project\2015\HiVi Gold Pro\HiVi Gold Quang Hanh_HaiPhong\HiVi Gold Pro 2014 V2 20141030\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmTemSetting.resources
+D:\0000Cong ty\project\2015\HiVi Gold Pro\HiVi Gold Quang Hanh_HaiPhong\HiVi Gold Pro 2014 V2 20141030\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.Resources.resources
+D:\0000Cong ty\project\2015\HiVi Gold Pro\HiVi Gold Quang Hanh_HaiPhong\HiVi Gold Pro 2014 V2 20141030\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.vbproj.GenerateResource.Cache
+D:\0000Cong ty\project\2015\HiVi Gold Pro\HiVi Gold Quang Hanh_HaiPhong\HiVi Gold Pro 2014 V2 20141030\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.dll
+D:\0000Cong ty\project\2015\HiVi Gold Pro\HiVi Gold Quang Hanh_HaiPhong\HiVi Gold Pro 2014 V2 20141030\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.xml
+D:\0000Cong ty\project\2015\HiVi Gold Pro\HiVi Gold Quang Hanh_HaiPhong\HiVi Gold Pro 2014 V2 20141030\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.pdb
+D:\0000Cong ty\project\2015\HiVi Gold Pro\HiVi Gold Quang Hanh_HaiPhong\HiVi Gold Pro 2014 V2 20141030\source\PFrmDmvt2\obj\Release\ResolveAssemblyReference.cache
+D:\0000Cong ty\project\2015\HiVi Gold Pro\HiVi Gold Quang Hanh_HaiPhong\HiVi Gold Pro 2014 V2 20141030\source\PFrmDmvt2\obj\Release\PFrmDmvt2.ctrItem.resources
+D:\0000Cong ty\project\2015\HiVi Gold Pro\HiVi Gold Quang Hanh_HaiPhong\HiVi Gold Pro 2014 V2 20141030\source\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmBarcode.resources
+D:\0000Cong ty\project\2015\HiVi Gold Pro\HiVi Gold Quang Hanh_HaiPhong\HiVi Gold Pro 2014 V2 20141030\source\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmConfig.resources
+D:\0000Cong ty\project\2015\HiVi Gold Pro\HiVi Gold Quang Hanh_HaiPhong\HiVi Gold Pro 2014 V2 20141030\source\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmCopy.resources
+D:\0000Cong ty\project\2015\HiVi Gold Pro\HiVi Gold Quang Hanh_HaiPhong\HiVi Gold Pro 2014 V2 20141030\source\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmGroup.resources
+D:\0000Cong ty\project\2015\HiVi Gold Pro\HiVi Gold Quang Hanh_HaiPhong\HiVi Gold Pro 2014 V2 20141030\source\PFrmDmvt2\obj\Release\PFrmDmvt2.ctrProperty.resources
+D:\0000Cong ty\project\2015\HiVi Gold Pro\HiVi Gold Quang Hanh_HaiPhong\HiVi Gold Pro 2014 V2 20141030\source\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmTemSetting.resources
+D:\0000Cong ty\project\2015\HiVi Gold Pro\HiVi Gold Quang Hanh_HaiPhong\HiVi Gold Pro 2014 V2 20141030\source\PFrmDmvt2\obj\Release\PFrmDmvt2.Resources.resources
+D:\0000Cong ty\project\2015\HiVi Gold Pro\HiVi Gold Quang Hanh_HaiPhong\HiVi Gold Pro 2014 V2 20141030\source\PFrmDmvt2\obj\Release\PFrmDmvt2.vbproj.GenerateResource.Cache
+D:\0000Cong ty\project\2015\HiVi Gold Pro\HiVi Gold Quang Hanh_HaiPhong\HiVi Gold Pro 2014 V2 20141030\source\PFrmDmvt2\obj\Release\PFrmDmvt2.dll
+D:\0000Cong ty\project\2015\HiVi Gold Pro\HiVi Gold Quang Hanh_HaiPhong\HiVi Gold Pro 2014 V2 20141030\source\PFrmDmvt2\obj\Release\PFrmDmvt2.xml
+D:\0000Cong ty\project\2015\HiVi Gold Pro\HiVi Gold Quang Hanh_HaiPhong\HiVi Gold Pro 2014 V2 20141030\source\PFrmDmvt2\obj\Release\PFrmDmvt2.pdb
+D:\0000Cong ty\project\2015\HiVi Gold Pro\HiVi Gold Quang Hanh_HaiPhong\HiVi Gold Pro 2014 V2 20141030\source\PFrmDmvt2_bankhac\obj\Release\ResolveAssemblyReference.cache
+D:\0000Cong ty\project\2015\HiVi Gold Pro\HiVi Gold Quang Hanh_HaiPhong\HiVi Gold Pro 2014 V2 20141030\source\PFrmDmvt2_bankhac\obj\Release\PFrmDmvt2.ctrItem.resources
+D:\0000Cong ty\project\2015\HiVi Gold Pro\HiVi Gold Quang Hanh_HaiPhong\HiVi Gold Pro 2014 V2 20141030\source\PFrmDmvt2_bankhac\obj\Release\PFrmDmvt2.FrmBarcode.resources
+D:\0000Cong ty\project\2015\HiVi Gold Pro\HiVi Gold Quang Hanh_HaiPhong\HiVi Gold Pro 2014 V2 20141030\source\PFrmDmvt2_bankhac\obj\Release\PFrmDmvt2.FrmConfig.resources
+D:\0000Cong ty\project\2015\HiVi Gold Pro\HiVi Gold Quang Hanh_HaiPhong\HiVi Gold Pro 2014 V2 20141030\source\PFrmDmvt2_bankhac\obj\Release\PFrmDmvt2.FrmCopy.resources
+D:\0000Cong ty\project\2015\HiVi Gold Pro\HiVi Gold Quang Hanh_HaiPhong\HiVi Gold Pro 2014 V2 20141030\source\PFrmDmvt2_bankhac\obj\Release\PFrmDmvt2.FrmGroup.resources
+D:\0000Cong ty\project\2015\HiVi Gold Pro\HiVi Gold Quang Hanh_HaiPhong\HiVi Gold Pro 2014 V2 20141030\source\PFrmDmvt2_bankhac\obj\Release\PFrmDmvt2.ctrProperty.resources
+D:\0000Cong ty\project\2015\HiVi Gold Pro\HiVi Gold Quang Hanh_HaiPhong\HiVi Gold Pro 2014 V2 20141030\source\PFrmDmvt2_bankhac\obj\Release\PFrmDmvt2.FrmTemSetting.resources
+D:\0000Cong ty\project\2015\HiVi Gold Pro\HiVi Gold Quang Hanh_HaiPhong\HiVi Gold Pro 2014 V2 20141030\source\PFrmDmvt2_bankhac\obj\Release\PFrmDmvt2.Resources.resources
+D:\0000Cong ty\project\2015\HiVi Gold Pro\HiVi Gold Quang Hanh_HaiPhong\HiVi Gold Pro 2014 V2 20141030\source\PFrmDmvt2_bankhac\obj\Release\PFrmDmvt2.vbproj.GenerateResource.Cache
+D:\0000Cong ty\project\2015\HiVi Gold Pro\HiVi Gold Quang Hanh_HaiPhong\HiVi Gold Pro 2014 V2 20141030\source\PFrmDmvt2_bankhac\obj\Release\PFrmDmvt2.dll
+D:\0000Cong ty\project\2015\HiVi Gold Pro\HiVi Gold Quang Hanh_HaiPhong\HiVi Gold Pro 2014 V2 20141030\source\PFrmDmvt2_bankhac\obj\Release\PFrmDmvt2.xml
+D:\0000Cong ty\project\2015\HiVi Gold Pro\HiVi Gold Quang Hanh_HaiPhong\HiVi Gold Pro 2014 V2 20141030\source\PFrmDmvt2_bankhac\obj\Release\PFrmDmvt2.pdb
+E:\Project\Hivi\Phan mem chuan\HiVi Gold Pro 2014 New\app\PFrmDmvt2.dll
+E:\Project\Hivi\Phan mem chuan\HiVi Gold Pro 2014 New\app\PFrmDmvt2.pdb
+E:\Project\Hivi\Phan mem chuan\HiVi Gold Pro 2014 New\app\PFrmDmvt2.xml
+E:\Project\Hivi\Phan mem chuan\HiVi Gold Pro 2014 New\soucre\PFrmDmvt2\obj\Release\ResolveAssemblyReference.cache
+E:\Project\Hivi\Phan mem chuan\HiVi Gold Pro 2014 New\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.ctrItem.resources
+E:\Project\Hivi\Phan mem chuan\HiVi Gold Pro 2014 New\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmBarcode.resources
+E:\Project\Hivi\Phan mem chuan\HiVi Gold Pro 2014 New\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmConfig.resources
+E:\Project\Hivi\Phan mem chuan\HiVi Gold Pro 2014 New\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmCopy.resources
+E:\Project\Hivi\Phan mem chuan\HiVi Gold Pro 2014 New\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmGroup.resources
+E:\Project\Hivi\Phan mem chuan\HiVi Gold Pro 2014 New\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.ctrProperty.resources
+E:\Project\Hivi\Phan mem chuan\HiVi Gold Pro 2014 New\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmTemSetting.resources
+E:\Project\Hivi\Phan mem chuan\HiVi Gold Pro 2014 New\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.Resources.resources
+E:\Project\Hivi\Phan mem chuan\HiVi Gold Pro 2014 New\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.vbproj.GenerateResource.Cache
+E:\Project\Hivi\Phan mem chuan\HiVi Gold Pro 2014 New\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.dll
+E:\Project\Hivi\Phan mem chuan\HiVi Gold Pro 2014 New\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.xml
+E:\Project\Hivi\Phan mem chuan\HiVi Gold Pro 2014 New\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.pdb
+E:\HiVi\Phan mem chuan\HiVi Gold Pro 2014 New\app\PFrmDmvt2.dll
+E:\HiVi\Phan mem chuan\HiVi Gold Pro 2014 New\app\PFrmDmvt2.pdb
+E:\HiVi\Phan mem chuan\HiVi Gold Pro 2014 New\app\PFrmDmvt2.xml
+E:\HiVi\Phan mem chuan\HiVi Gold Pro 2014 New\soucre\PFrmDmvt2\obj\Release\ResolveAssemblyReference.cache
+E:\HiVi\Phan mem chuan\HiVi Gold Pro 2014 New\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.ctrItem.resources
+E:\HiVi\Phan mem chuan\HiVi Gold Pro 2014 New\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmBarcode.resources
+E:\HiVi\Phan mem chuan\HiVi Gold Pro 2014 New\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmConfig.resources
+E:\HiVi\Phan mem chuan\HiVi Gold Pro 2014 New\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmCopy.resources
+E:\HiVi\Phan mem chuan\HiVi Gold Pro 2014 New\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmGroup.resources
+E:\HiVi\Phan mem chuan\HiVi Gold Pro 2014 New\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.ctrProperty.resources
+E:\HiVi\Phan mem chuan\HiVi Gold Pro 2014 New\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmTemSetting.resources
+E:\HiVi\Phan mem chuan\HiVi Gold Pro 2014 New\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.Resources.resources
+E:\HiVi\Phan mem chuan\HiVi Gold Pro 2014 New\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.vbproj.GenerateResource.Cache
+E:\HiVi\Phan mem chuan\HiVi Gold Pro 2014 New\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.dll
+E:\HiVi\Phan mem chuan\HiVi Gold Pro 2014 New\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.xml
+E:\HiVi\Phan mem chuan\HiVi Gold Pro 2014 New\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.pdb
+E:\HiVi\PhanMemChuan\HiViGoldPro2014\app\PFrmDmvt2.dll
+E:\HiVi\PhanMemChuan\HiViGoldPro2014\app\PFrmDmvt2.pdb
+E:\HiVi\PhanMemChuan\HiViGoldPro2014\app\PFrmDmvt2.xml
+E:\HiVi\PhanMemChuan\HiViGoldPro2014\soucre\PFrmDmvt2\obj\Release\ResolveAssemblyReference.cache
+E:\HiVi\PhanMemChuan\HiViGoldPro2014\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.ctrItem.resources
+E:\HiVi\PhanMemChuan\HiViGoldPro2014\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmBarcode.resources
+E:\HiVi\PhanMemChuan\HiViGoldPro2014\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmConfig.resources
+E:\HiVi\PhanMemChuan\HiViGoldPro2014\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmCopy.resources
+E:\HiVi\PhanMemChuan\HiViGoldPro2014\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmGroup.resources
+E:\HiVi\PhanMemChuan\HiViGoldPro2014\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.ctrProperty.resources
+E:\HiVi\PhanMemChuan\HiViGoldPro2014\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmTemSetting.resources
+E:\HiVi\PhanMemChuan\HiViGoldPro2014\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.Resources.resources
+E:\HiVi\PhanMemChuan\HiViGoldPro2014\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.vbproj.GenerateResource.Cache
+E:\HiVi\PhanMemChuan\HiViGoldPro2014\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.dll
+E:\HiVi\PhanMemChuan\HiViGoldPro2014\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.xml
+E:\HiVi\PhanMemChuan\HiViGoldPro2014\soucre\PFrmDmvt2\obj\Release\PFrmDmvt2.pdb
+D:\0000Cong ty\project\2015\HiVi Gold Pro\HiVi Gold Kim Dung_TS\app\PFrmDmvt2.dll
+D:\0000Cong ty\project\2015\HiVi Gold Pro\HiVi Gold Kim Dung_TS\app\PFrmDmvt2.pdb
+D:\0000Cong ty\project\2015\HiVi Gold Pro\HiVi Gold Kim Dung_TS\app\PFrmDmvt2.xml
+D:\0000Cong ty\project\2015\HiVi Gold Pro\HiVi Gold Kim Dung_TS\source\PFrmDmvt2\obj\Release\ResolveAssemblyReference.cache
+D:\0000Cong ty\project\2015\HiVi Gold Pro\HiVi Gold Kim Dung_TS\source\PFrmDmvt2\obj\Release\PFrmDmvt2.ctrItem.resources
+D:\0000Cong ty\project\2015\HiVi Gold Pro\HiVi Gold Kim Dung_TS\source\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmBarcode.resources
+D:\0000Cong ty\project\2015\HiVi Gold Pro\HiVi Gold Kim Dung_TS\source\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmConfig.resources
+D:\0000Cong ty\project\2015\HiVi Gold Pro\HiVi Gold Kim Dung_TS\source\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmCopy.resources
+D:\0000Cong ty\project\2015\HiVi Gold Pro\HiVi Gold Kim Dung_TS\source\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmGroup.resources
+D:\0000Cong ty\project\2015\HiVi Gold Pro\HiVi Gold Kim Dung_TS\source\PFrmDmvt2\obj\Release\PFrmDmvt2.ctrProperty.resources
+D:\0000Cong ty\project\2015\HiVi Gold Pro\HiVi Gold Kim Dung_TS\source\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmTemSetting.resources
+D:\0000Cong ty\project\2015\HiVi Gold Pro\HiVi Gold Kim Dung_TS\source\PFrmDmvt2\obj\Release\PFrmDmvt2.Resources.resources
+D:\0000Cong ty\project\2015\HiVi Gold Pro\HiVi Gold Kim Dung_TS\source\PFrmDmvt2\obj\Release\PFrmDmvt2.vbproj.GenerateResource.Cache
+D:\0000Cong ty\project\2015\HiVi Gold Pro\HiVi Gold Kim Dung_TS\source\PFrmDmvt2\obj\Release\PFrmDmvt2.dll
+D:\0000Cong ty\project\2015\HiVi Gold Pro\HiVi Gold Kim Dung_TS\source\PFrmDmvt2\obj\Release\PFrmDmvt2.xml
+D:\0000Cong ty\project\2015\HiVi Gold Pro\HiVi Gold Kim Dung_TS\source\PFrmDmvt2\obj\Release\PFrmDmvt2.pdb
+D:\0000Cong ty\project\2015\HiVi Gold Pro\HiVi Gold 2014 Chuan\app\PFrmDmvt2.dll
+D:\0000Cong ty\project\2015\HiVi Gold Pro\HiVi Gold 2014 Chuan\app\PFrmDmvt2.pdb
+D:\0000Cong ty\project\2015\HiVi Gold Pro\HiVi Gold 2014 Chuan\app\PFrmDmvt2.xml
+D:\0000Cong ty\project\2015\HiVi Gold Pro\HiVi Gold 2014 Chuan\source\PFrmDmvt2\obj\Release\ResolveAssemblyReference.cache
+D:\0000Cong ty\project\2015\HiVi Gold Pro\HiVi Gold 2014 Chuan\source\PFrmDmvt2\obj\Release\PFrmDmvt2.ctrItem.resources
+D:\0000Cong ty\project\2015\HiVi Gold Pro\HiVi Gold 2014 Chuan\source\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmBarcode.resources
+D:\0000Cong ty\project\2015\HiVi Gold Pro\HiVi Gold 2014 Chuan\source\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmConfig.resources
+D:\0000Cong ty\project\2015\HiVi Gold Pro\HiVi Gold 2014 Chuan\source\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmCopy.resources
+D:\0000Cong ty\project\2015\HiVi Gold Pro\HiVi Gold 2014 Chuan\source\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmGroup.resources
+D:\0000Cong ty\project\2015\HiVi Gold Pro\HiVi Gold 2014 Chuan\source\PFrmDmvt2\obj\Release\PFrmDmvt2.ctrProperty.resources
+D:\0000Cong ty\project\2015\HiVi Gold Pro\HiVi Gold 2014 Chuan\source\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmTemSetting.resources
+D:\0000Cong ty\project\2015\HiVi Gold Pro\HiVi Gold 2014 Chuan\source\PFrmDmvt2\obj\Release\PFrmDmvt2.Resources.resources
+D:\0000Cong ty\project\2015\HiVi Gold Pro\HiVi Gold 2014 Chuan\source\PFrmDmvt2\obj\Release\PFrmDmvt2.vbproj.GenerateResource.Cache
+D:\0000Cong ty\project\2015\HiVi Gold Pro\HiVi Gold 2014 Chuan\source\PFrmDmvt2\obj\Release\PFrmDmvt2.dll
+D:\0000Cong ty\project\2015\HiVi Gold Pro\HiVi Gold 2014 Chuan\source\PFrmDmvt2\obj\Release\PFrmDmvt2.xml
+D:\0000Cong ty\project\2015\HiVi Gold Pro\HiVi Gold 2014 Chuan\source\PFrmDmvt2\obj\Release\PFrmDmvt2.pdb
+I:\00ngoai\2021\Gold\Gold kiem kho\app\PFrmDmvt2.dll
+I:\00ngoai\2021\Gold\Gold kiem kho\app\PFrmDmvt2.pdb
+I:\00ngoai\2021\Gold\Gold kiem kho\app\PFrmDmvt2.xml
+I:\00ngoai\2021\Gold\Gold kiem kho\source\PFrmDmvt2\obj\Release\ResolveAssemblyReference.cache
+I:\00ngoai\2021\Gold\Gold kiem kho\source\PFrmDmvt2\obj\Release\PFrmDmvt2.ctrItem.resources
+I:\00ngoai\2021\Gold\Gold kiem kho\source\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmBarcode.resources
+I:\00ngoai\2021\Gold\Gold kiem kho\source\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmConfig.resources
+I:\00ngoai\2021\Gold\Gold kiem kho\source\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmCopy.resources
+I:\00ngoai\2021\Gold\Gold kiem kho\source\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmGroup.resources
+I:\00ngoai\2021\Gold\Gold kiem kho\source\PFrmDmvt2\obj\Release\PFrmDmvt2.ctrProperty.resources
+I:\00ngoai\2021\Gold\Gold kiem kho\source\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmTemSetting.resources
+I:\00ngoai\2021\Gold\Gold kiem kho\source\PFrmDmvt2\obj\Release\PFrmDmvt2.Resources.resources
+I:\00ngoai\2021\Gold\Gold kiem kho\source\PFrmDmvt2\obj\Release\PFrmDmvt2.vbproj.GenerateResource.Cache
+I:\00ngoai\2021\Gold\Gold kiem kho\source\PFrmDmvt2\obj\Release\PFrmDmvt2.dll
+I:\00ngoai\2021\Gold\Gold kiem kho\source\PFrmDmvt2\obj\Release\PFrmDmvt2.xml
+I:\00ngoai\2021\Gold\Gold kiem kho\source\PFrmDmvt2\obj\Release\PFrmDmvt2.pdb
+I:\00ngoai\2021\Gold\Gold kiem kho\source\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmChonMayIn.resources
+E:\laptrinh\Gold kiem kho\source\PFrmDmvt2\obj\Release\PFrmDmvt2.vbproj.AssemblyReference.cache
+E:\laptrinh\Gold kiem kho\source\PFrmDmvt2\obj\Release\PFrmDmvt2.ctrItem.resources
+E:\laptrinh\Gold kiem kho\source\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmBarcode.resources
+E:\laptrinh\Gold kiem kho\source\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmChonMayIn.resources
+E:\laptrinh\Gold kiem kho\source\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmConfig.resources
+E:\laptrinh\Gold kiem kho\source\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmCopy.resources
+E:\laptrinh\Gold kiem kho\source\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmGroup.resources
+E:\laptrinh\Gold kiem kho\source\PFrmDmvt2\obj\Release\PFrmDmvt2.ctrProperty.resources
+E:\laptrinh\Gold kiem kho\source\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmTemSetting.resources
+E:\laptrinh\Gold kiem kho\source\PFrmDmvt2\obj\Release\PFrmDmvt2.Resources.resources
+E:\laptrinh\Gold kiem kho\source\PFrmDmvt2\obj\Release\PFrmDmvt2.vbproj.GenerateResource.cache
+E:\laptrinh\Gold kiem kho\source\PFrmDmvt2\obj\Release\PFrmDmvt2.vbproj.CoreCompileInputs.cache
+E:\laptrinh\Gold kiem kho\app\PFrmDmvt2.dll
+E:\laptrinh\Gold kiem kho\app\PFrmDmvt2.pdb
+E:\laptrinh\Gold kiem kho\app\PFrmDmvt2.xml
+E:\laptrinh\Gold kiem kho\source\PFrmDmvt2\obj\Release\PFrmDmvt2.vbproj.CopyComplete
+E:\laptrinh\Gold kiem kho\source\PFrmDmvt2\obj\Release\PFrmDmvt2.dll
+E:\laptrinh\Gold kiem kho\source\PFrmDmvt2\obj\Release\PFrmDmvt2.xml
+E:\laptrinh\Gold kiem kho\source\PFrmDmvt2\obj\Release\PFrmDmvt2.pdb
+E:\laptrinh\2024\Gold Ngo Hong\app\PFrmDmvt2.dll
+E:\laptrinh\2024\Gold Ngo Hong\app\PFrmDmvt2.pdb
+E:\laptrinh\2024\Gold Ngo Hong\app\PFrmDmvt2.xml
+E:\laptrinh\2024\Gold Ngo Hong\source\PFrmDmvt2\obj\Release\PFrmDmvt2.vbproj.AssemblyReference.cache
+E:\laptrinh\2024\Gold Ngo Hong\source\PFrmDmvt2\obj\Release\PFrmDmvt2.ctrItem.resources
+E:\laptrinh\2024\Gold Ngo Hong\source\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmBarcode.resources
+E:\laptrinh\2024\Gold Ngo Hong\source\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmChonMayIn.resources
+E:\laptrinh\2024\Gold Ngo Hong\source\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmConfig.resources
+E:\laptrinh\2024\Gold Ngo Hong\source\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmCopy.resources
+E:\laptrinh\2024\Gold Ngo Hong\source\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmGroup.resources
+E:\laptrinh\2024\Gold Ngo Hong\source\PFrmDmvt2\obj\Release\PFrmDmvt2.ctrProperty.resources
+E:\laptrinh\2024\Gold Ngo Hong\source\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmTemSetting.resources
+E:\laptrinh\2024\Gold Ngo Hong\source\PFrmDmvt2\obj\Release\PFrmDmvt2.Resources.resources
+E:\laptrinh\2024\Gold Ngo Hong\source\PFrmDmvt2\obj\Release\PFrmDmvt2.vbproj.GenerateResource.cache
+E:\laptrinh\2024\Gold Ngo Hong\source\PFrmDmvt2\obj\Release\PFrmDmvt2.vbproj.CoreCompileInputs.cache
+E:\laptrinh\2024\Gold Ngo Hong\source\PFrmDmvt2\obj\Release\PFrmDmvt2.vbproj.CopyComplete
+E:\laptrinh\2024\Gold Ngo Hong\source\PFrmDmvt2\obj\Release\PFrmDmvt2.dll
+E:\laptrinh\2024\Gold Ngo Hong\source\PFrmDmvt2\obj\Release\PFrmDmvt2.xml
+E:\laptrinh\2024\Gold Ngo Hong\source\PFrmDmvt2\obj\Release\PFrmDmvt2.pdb
+E:\laptrinh\2024\Gold Ngo Hong\source\PFrmDmvt2_cacNhaKhac\obj\Release\PFrmDmvt2.vbproj.AssemblyReference.cache
+E:\laptrinh\2024\Gold Ngo Hong\source\PFrmDmvt2_cacNhaKhac\obj\Release\PFrmDmvt2.ctrItem.resources
+E:\laptrinh\2024\Gold Ngo Hong\source\PFrmDmvt2_cacNhaKhac\obj\Release\PFrmDmvt2.FrmBarcode.resources
+E:\laptrinh\2024\Gold Ngo Hong\source\PFrmDmvt2_cacNhaKhac\obj\Release\PFrmDmvt2.FrmChonMayIn.resources
+E:\laptrinh\2024\Gold Ngo Hong\source\PFrmDmvt2_cacNhaKhac\obj\Release\PFrmDmvt2.FrmConfig.resources
+E:\laptrinh\2024\Gold Ngo Hong\source\PFrmDmvt2_cacNhaKhac\obj\Release\PFrmDmvt2.FrmCopy.resources
+E:\laptrinh\2024\Gold Ngo Hong\source\PFrmDmvt2_cacNhaKhac\obj\Release\PFrmDmvt2.FrmGroup.resources
+E:\laptrinh\2024\Gold Ngo Hong\source\PFrmDmvt2_cacNhaKhac\obj\Release\PFrmDmvt2.ctrProperty.resources
+E:\laptrinh\2024\Gold Ngo Hong\source\PFrmDmvt2_cacNhaKhac\obj\Release\PFrmDmvt2.FrmTemSetting.resources
+E:\laptrinh\2024\Gold Ngo Hong\source\PFrmDmvt2_cacNhaKhac\obj\Release\PFrmDmvt2.Resources.resources
+E:\laptrinh\2024\Gold Ngo Hong\source\PFrmDmvt2_cacNhaKhac\obj\Release\PFrmDmvt2.vbproj.GenerateResource.cache
+E:\laptrinh\2024\Gold Ngo Hong\source\PFrmDmvt2_cacNhaKhac\obj\Release\PFrmDmvt2.vbproj.CoreCompileInputs.cache
+E:\laptrinh\2024\Gold Ngo Hong\source\PFrmDmvt2_cacNhaKhac\obj\Release\PFrmDmvt2.vbproj.CopyComplete
+E:\laptrinh\2024\Gold Ngo Hong\source\PFrmDmvt2_cacNhaKhac\obj\Release\PFrmDmvt2.dll
+E:\laptrinh\2024\Gold Ngo Hong\source\PFrmDmvt2_cacNhaKhac\obj\Release\PFrmDmvt2.xml
+E:\laptrinh\2024\Gold Ngo Hong\source\PFrmDmvt2_cacNhaKhac\obj\Release\PFrmDmvt2.pdb
+E:\laptrinh\2025\gold bao khue\app\PFrmDmvt2.dll
+E:\laptrinh\2025\gold bao khue\app\PFrmDmvt2.pdb
+E:\laptrinh\2025\gold bao khue\app\PFrmDmvt2.xml
+E:\laptrinh\2025\gold bao khue\source\PFrmDmvt2\obj\Release\PFrmDmvt2.vbproj.AssemblyReference.cache
+E:\laptrinh\2025\gold bao khue\source\PFrmDmvt2\obj\Release\PFrmDmvt2.ctrItem.resources
+E:\laptrinh\2025\gold bao khue\source\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmBarcode.resources
+E:\laptrinh\2025\gold bao khue\source\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmChonMayIn.resources
+E:\laptrinh\2025\gold bao khue\source\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmConfig.resources
+E:\laptrinh\2025\gold bao khue\source\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmCopy.resources
+E:\laptrinh\2025\gold bao khue\source\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmGroup.resources
+E:\laptrinh\2025\gold bao khue\source\PFrmDmvt2\obj\Release\PFrmDmvt2.ctrProperty.resources
+E:\laptrinh\2025\gold bao khue\source\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmTemSetting.resources
+E:\laptrinh\2025\gold bao khue\source\PFrmDmvt2\obj\Release\PFrmDmvt2.Resources.resources
+E:\laptrinh\2025\gold bao khue\source\PFrmDmvt2\obj\Release\PFrmDmvt2.vbproj.GenerateResource.cache
+E:\laptrinh\2025\gold bao khue\source\PFrmDmvt2\obj\Release\PFrmDmvt2.vbproj.CoreCompileInputs.cache
+E:\laptrinh\2025\gold bao khue\source\PFrmDmvt2\obj\Release\PFrmDmvt2.vbproj.CopyComplete
+E:\laptrinh\2025\gold bao khue\source\PFrmDmvt2\obj\Release\PFrmDmvt2.dll
+E:\laptrinh\2025\gold bao khue\source\PFrmDmvt2\obj\Release\PFrmDmvt2.xml
+E:\laptrinh\2025\gold bao khue\source\PFrmDmvt2\obj\Release\PFrmDmvt2.pdb
+E:\laptrinh\2025\Phu quang\app\PFrmDmvt2.dll
+E:\laptrinh\2025\Phu quang\app\PFrmDmvt2.pdb
+E:\laptrinh\2025\Phu quang\app\PFrmDmvt2.xml
+E:\laptrinh\2025\Phu quang\source\PFrmDmvt2\obj\Release\PFrmDmvt2.vbproj.AssemblyReference.cache
+E:\laptrinh\2025\Phu quang\source\PFrmDmvt2\obj\Release\PFrmDmvt2.ctrItem.resources
+E:\laptrinh\2025\Phu quang\source\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmBarcode.resources
+E:\laptrinh\2025\Phu quang\source\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmChonMayIn.resources
+E:\laptrinh\2025\Phu quang\source\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmConfig.resources
+E:\laptrinh\2025\Phu quang\source\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmCopy.resources
+E:\laptrinh\2025\Phu quang\source\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmGroup.resources
+E:\laptrinh\2025\Phu quang\source\PFrmDmvt2\obj\Release\PFrmDmvt2.ctrProperty.resources
+E:\laptrinh\2025\Phu quang\source\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmTemSetting.resources
+E:\laptrinh\2025\Phu quang\source\PFrmDmvt2\obj\Release\PFrmDmvt2.Resources.resources
+E:\laptrinh\2025\Phu quang\source\PFrmDmvt2\obj\Release\PFrmDmvt2.vbproj.GenerateResource.cache
+E:\laptrinh\2025\Phu quang\source\PFrmDmvt2\obj\Release\PFrmDmvt2.vbproj.CoreCompileInputs.cache
+E:\laptrinh\2025\Phu quang\source\PFrmDmvt2\obj\Release\PFrmDmvt2.vbproj.CopyComplete
+E:\laptrinh\2025\Phu quang\source\PFrmDmvt2\obj\Release\PFrmDmvt2.dll
+E:\laptrinh\2025\Phu quang\source\PFrmDmvt2\obj\Release\PFrmDmvt2.xml
+E:\laptrinh\2025\Phu quang\source\PFrmDmvt2\obj\Release\PFrmDmvt2.pdb
+D:\laptrinh\2024\Gold Ngo Hong\app\PFrmDmvt2.dll
+D:\laptrinh\2024\Gold Ngo Hong\app\PFrmDmvt2.pdb
+D:\laptrinh\2024\Gold Ngo Hong\app\PFrmDmvt2.xml
+D:\laptrinh\2024\Gold Ngo Hong\source\PFrmDmvt2\obj\Release\PFrmDmvt2.vbproj.AssemblyReference.cache
+D:\laptrinh\2024\Gold Ngo Hong\source\PFrmDmvt2\obj\Release\PFrmDmvt2.ctrItem.resources
+D:\laptrinh\2024\Gold Ngo Hong\source\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmBarcode.resources
+D:\laptrinh\2024\Gold Ngo Hong\source\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmChonMayIn.resources
+D:\laptrinh\2024\Gold Ngo Hong\source\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmConfig.resources
+D:\laptrinh\2024\Gold Ngo Hong\source\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmCopy.resources
+D:\laptrinh\2024\Gold Ngo Hong\source\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmGroup.resources
+D:\laptrinh\2024\Gold Ngo Hong\source\PFrmDmvt2\obj\Release\PFrmDmvt2.ctrProperty.resources
+D:\laptrinh\2024\Gold Ngo Hong\source\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmTemSetting.resources
+D:\laptrinh\2024\Gold Ngo Hong\source\PFrmDmvt2\obj\Release\PFrmDmvt2.Resources.resources
+D:\laptrinh\2024\Gold Ngo Hong\source\PFrmDmvt2\obj\Release\PFrmDmvt2.vbproj.GenerateResource.cache
+D:\laptrinh\2024\Gold Ngo Hong\source\PFrmDmvt2\obj\Release\PFrmDmvt2.vbproj.CoreCompileInputs.cache
+D:\laptrinh\2024\Gold Ngo Hong\source\PFrmDmvt2\obj\Release\PFrmDmvt2.vbproj.Up2Date
+D:\laptrinh\2024\Gold Ngo Hong\source\PFrmDmvt2\obj\Release\PFrmDmvt2.dll
+D:\laptrinh\2024\Gold Ngo Hong\source\PFrmDmvt2\obj\Release\PFrmDmvt2.xml
+D:\laptrinh\2024\Gold Ngo Hong\source\PFrmDmvt2\obj\Release\PFrmDmvt2.pdb
+D:\laptrinh\2025\Kim phat\app\PFrmDmvt2.dll
+D:\laptrinh\2025\Kim phat\app\PFrmDmvt2.pdb
+D:\laptrinh\2025\Kim phat\app\PFrmDmvt2.xml
+D:\laptrinh\2025\Kim phat\source\PFrmDmvt2\obj\Release\PFrmDmvt2.vbproj.AssemblyReference.cache
+D:\laptrinh\2025\Kim phat\source\PFrmDmvt2\obj\Release\PFrmDmvt2.ctrItem.resources
+D:\laptrinh\2025\Kim phat\source\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmBarcode.resources
+D:\laptrinh\2025\Kim phat\source\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmChonMayIn.resources
+D:\laptrinh\2025\Kim phat\source\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmConfig.resources
+D:\laptrinh\2025\Kim phat\source\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmCopy.resources
+D:\laptrinh\2025\Kim phat\source\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmGroup.resources
+D:\laptrinh\2025\Kim phat\source\PFrmDmvt2\obj\Release\PFrmDmvt2.ctrProperty.resources
+D:\laptrinh\2025\Kim phat\source\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmTemSetting.resources
+D:\laptrinh\2025\Kim phat\source\PFrmDmvt2\obj\Release\PFrmDmvt2.Resources.resources
+D:\laptrinh\2025\Kim phat\source\PFrmDmvt2\obj\Release\PFrmDmvt2.vbproj.GenerateResource.cache
+D:\laptrinh\2025\Kim phat\source\PFrmDmvt2\obj\Release\PFrmDmvt2.vbproj.CoreCompileInputs.cache
+D:\laptrinh\2025\Kim phat\source\PFrmDmvt2\obj\Release\PFrmDmvt2.vbproj.Up2Date
+D:\laptrinh\2025\Kim phat\source\PFrmDmvt2\obj\Release\PFrmDmvt2.dll
+D:\laptrinh\2025\Kim phat\source\PFrmDmvt2\obj\Release\PFrmDmvt2.xml
+D:\laptrinh\2025\Kim phat\source\PFrmDmvt2\obj\Release\PFrmDmvt2.pdb
+C:\Users\This PC\Downloads\PFrmDmvt2\obj\Release\PFrmDmvt2.vbproj.AssemblyReference.cache
+C:\Users\This PC\Downloads\PFrmDmvt2\obj\Release\PFrmDmvt2.ctrItem.resources
+C:\Users\This PC\Downloads\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmBarcode.resources
+C:\Users\This PC\Downloads\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmChonMayIn.resources
+C:\Users\This PC\Downloads\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmConfig.resources
+C:\Users\This PC\Downloads\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmCopy.resources
+C:\Users\This PC\Downloads\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmGroup.resources
+C:\Users\This PC\Downloads\PFrmDmvt2\obj\Release\PFrmDmvt2.ctrProperty.resources
+C:\Users\This PC\Downloads\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmTemSetting.resources
+C:\Users\This PC\Downloads\PFrmDmvt2\obj\Release\PFrmDmvt2.Resources.resources
+C:\Users\This PC\Downloads\PFrmDmvt2\obj\Release\PFrmDmvt2.vbproj.GenerateResource.cache
+C:\Users\This PC\Downloads\PFrmDmvt2\obj\Release\PFrmDmvt2.vbproj.CoreCompileInputs.cache
+e:\code dmvt2\PFrmDmvt2\obj\Release\PFrmDmvt2.vbproj.AssemblyReference.cache
+e:\code dmvt2\PFrmDmvt2\obj\Release\PFrmDmvt2.ctrItem.resources
+e:\code dmvt2\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmBarcode.resources
+e:\code dmvt2\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmChonMayIn.resources
+e:\code dmvt2\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmConfig.resources
+e:\code dmvt2\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmCopy.resources
+e:\code dmvt2\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmGroup.resources
+e:\code dmvt2\PFrmDmvt2\obj\Release\PFrmDmvt2.ctrProperty.resources
+e:\code dmvt2\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmTemSetting.resources
+e:\code dmvt2\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmCap.resources
+e:\code dmvt2\PFrmDmvt2\obj\Release\PFrmDmvt2.Resources.resources
+e:\code dmvt2\PFrmDmvt2\obj\Release\PFrmDmvt2.vbproj.GenerateResource.cache
+e:\code dmvt2\PFrmDmvt2\obj\Release\PFrmDmvt2.vbproj.CoreCompileInputs.cache
+e:\code dmvt2\PFrmDmvt2\obj\Release\PFrmDmvt2.dll
+e:\code dmvt2\PFrmDmvt2\obj\Release\PFrmDmvt2.xml
+e:\code dmvt2\PFrmDmvt2\obj\Release\PFrmDmvt2.pdb
+e:\app\PFrmDmvt2.dll
+e:\app\PFrmDmvt2.pdb
+e:\app\PFrmDmvt2.xml
+e:\code dmvt2\PFrmDmvt2\obj\Release\PFrmDmvt2.vbproj.Up2Date
+e:\code dmvt2\build\app\PFrmDmvt2.dll
+e:\code dmvt2\build\app\PFrmDmvt2.pdb
+e:\code dmvt2\build\app\PFrmDmvt2.xml
+d:\code dmvt2\code dmvt2\build\app\PFrmDmvt2.dll
+d:\code dmvt2\code dmvt2\PFrmDmvt2\obj\Release\PFrmDmvt2.vbproj.AssemblyReference.cache
+d:\code dmvt2\code dmvt2\PFrmDmvt2\obj\Release\PFrmDmvt2.ctrItem.resources
+d:\code dmvt2\code dmvt2\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmBarcode.resources
+d:\code dmvt2\code dmvt2\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmChonMayIn.resources
+d:\code dmvt2\code dmvt2\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmConfig.resources
+d:\code dmvt2\code dmvt2\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmCopy.resources
+d:\code dmvt2\code dmvt2\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmGroup.resources
+d:\code dmvt2\code dmvt2\PFrmDmvt2\obj\Release\PFrmDmvt2.ctrProperty.resources
+d:\code dmvt2\code dmvt2\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmTemSetting.resources
+d:\code dmvt2\code dmvt2\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmCap.resources
+d:\code dmvt2\code dmvt2\PFrmDmvt2\obj\Release\PFrmDmvt2.Resources.resources
+d:\code dmvt2\code dmvt2\PFrmDmvt2\obj\Release\PFrmDmvt2.vbproj.GenerateResource.cache
+d:\code dmvt2\code dmvt2\PFrmDmvt2\obj\Release\PFrmDmvt2.vbproj.CoreCompileInputs.cache
+d:\code dmvt2\code dmvt2\PFrmDmvt2\obj\Release\PFrmDmvt2.vbproj.Up2Date
+d:\code dmvt2\code dmvt2\PFrmDmvt2\obj\Release\PFrmDmvt2.dll
+d:\code dmvt2\code dmvt2\PFrmDmvt2\obj\Release\PFrmDmvt2.xml
+d:\code dmvt2\code dmvt2\PFrmDmvt2\obj\Release\PFrmDmvt2.pdb
+d:\code dmvt2\code dmvt2\build\app\PFrmDmvt2.pdb
+d:\code dmvt2\code dmvt2\build\app\PFrmDmvt2.xml
+D:\laptrinh\2025\Kim phat\source\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmCap.resources
+D:\Project Manager\hivi-gold\app\PFrmDmvt2.dll
+D:\Project Manager\hivi-gold\app\PFrmDmvt2.pdb
+D:\Project Manager\hivi-gold\app\PFrmDmvt2.xml
+D:\Project Manager\hivi-gold\sources\PFrmDmvt2\obj\Release\PFrmDmvt2.vbprojResolveAssemblyReference.cache
+D:\Project Manager\hivi-gold\sources\PFrmDmvt2\obj\Release\PFrmDmvt2.ctrItem.resources
+D:\Project Manager\hivi-gold\sources\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmBarcode.resources
+D:\Project Manager\hivi-gold\sources\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmChonMayIn.resources
+D:\Project Manager\hivi-gold\sources\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmConfig.resources
+D:\Project Manager\hivi-gold\sources\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmCopy.resources
+D:\Project Manager\hivi-gold\sources\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmGroup.resources
+D:\Project Manager\hivi-gold\sources\PFrmDmvt2\obj\Release\PFrmDmvt2.ctrProperty.resources
+D:\Project Manager\hivi-gold\sources\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmTemSetting.resources
+D:\Project Manager\hivi-gold\sources\PFrmDmvt2\obj\Release\PFrmDmvt2.FrmCap.resources
+D:\Project Manager\hivi-gold\sources\PFrmDmvt2\obj\Release\PFrmDmvt2.Resources.resources
+D:\Project Manager\hivi-gold\sources\PFrmDmvt2\obj\Release\PFrmDmvt2.vbproj.GenerateResource.Cache
+D:\Project Manager\hivi-gold\sources\PFrmDmvt2\obj\Release\PFrmDmvt2.dll
+D:\Project Manager\hivi-gold\sources\PFrmDmvt2\obj\Release\PFrmDmvt2.xml
+D:\Project Manager\hivi-gold\sources\PFrmDmvt2\obj\Release\PFrmDmvt2.pdb

@@ -1,1 +1,2 @@
-# hivi_gold
+# hivi-gold
+

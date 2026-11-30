@@ -1,0 +1,104 @@
+﻿<?xml version="1.0"?>
+<doc>
+<assembly>
+<name>
+PFrmDmvt2
+</name>
+</assembly>
+<members>
+<member name="P:PFrmDmvt2.My.Resources.Resources.ResourceManager">
+	<summary>
+  Returns the cached ResourceManager instance used by this class.
+</summary>
+</member><member name="P:PFrmDmvt2.My.Resources.Resources.Culture">
+	<summary>
+  Overrides the current thread's CurrentUICulture property for all
+  resource lookups using this strongly typed resource class.
+</summary>
+</member><member name="P:PFrmDmvt2.My.Resources.Resources.Add_icon">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:PFrmDmvt2.My.Resources.Resources.camera">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:PFrmDmvt2.My.Resources.Resources.enable">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:PFrmDmvt2.My.Resources.Resources.Gift_icon16">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:PFrmDmvt2.My.Resources.Resources.left_icone_5014_16">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:PFrmDmvt2.My.Resources.Resources.left_icone_5014_161">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:PFrmDmvt2.My.Resources.Resources.search">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:PFrmDmvt2.My.Resources.Resources.search1">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:PFrmDmvt2.My.Resources.Resources.tuyet">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="T:PFrmDmvt2.My.Resources.Resources">
+	<summary>
+  A strongly-typed resource class, for looking up localized strings, etc.
+</summary>
+</member><member name="M:PFrmDmvt2.ctrItem.ExportGridToExcel2(System.Data.DataTable,System.String,System.String,System.Boolean)">
+	<summary>
+ [THAY ĐỔI MỚI CỐT LÕI]: Hàm xuất dữ liệu danh mục vật tư ra file CSV (export2exceldmvt.csv)
+ - Thay thế hoàn toàn COM Interop Microsoft Excel (chậm, dễ treo excel.exe, cần cài Office)
+   bằng StreamWriter UTF-8 siêu nhanh, không phụ thuộc Excel.
+ - Chuẩn hóa định dạng cột, tiền tệ, khối lượng, tên nhóm hàng (có cache), link QR Code.
+ - Tự động kích hoạt BarTender in theo cơ chế Database Connection (1 Job cho toàn bộ danh sách).
+ </summary>
+</member><member name="M:PFrmDmvt2.ctrItem.EscapeCSV(System.String)">
+	<summary>
+ [THAY ĐỔI MỚI]: Chuẩn hóa chuỗi theo định dạng CSV (RFC 4180):
+ - Escape ký tự ngoặc kép " thành ""
+ - Bọc chuỗi trong cặp ngoặc kép "" nếu chứa dấu phẩy, dấu ngoặc kép, hoặc ký tự xuống dòng
+ </summary>
+</member><member name="M:PFrmDmvt2.ctrItem.inBartender(System.Data.DataTable)">
+	<summary>
+ [THAY ĐỔI MỚI]: In 1 tem -&gt; Chuyển sang xuất CSV và in qua BarTender Database Connection
+ </summary>
+</member><member name="M:PFrmDmvt2.ctrItem.inBartenderSLnhieu(System.Data.DataTable)">
+	<summary>
+ [THAY ĐỔI MỚI]: In nhiều tem -&gt; Xuất toàn bộ tem vào file CSV và in 1 Job duy nhất
+ (Thay thế cơ chế cũ lặp từng tem và gán SetNamedSubStringValue)
+ </summary>
+</member><member name="M:PFrmDmvt2.ctrItem.inBartenderExcel(System.Boolean)">
+	<summary>
+ Thực thi in BarTender an toàn, không làm đơ UI:
+ - Tạo và quản lý đối tượng BarTender.Application chuẩn xác, giải phóng toàn bộ trong Finally
+ - Gửi lệnh in với cơ chế không chờ vô hạn (WaitForSpool = False, Timeout = 10000ms) để không bao giờ bị treo/đơ giao diện
+ - Bắt và hiển thị toàn bộ thông điệp lỗi (btMsgs) từ BarTender lên màn hình nếu in thất bại
+ </summary>
+</member><member name="M:PFrmDmvt2.ctrItem.ctrItem_Disposed(System.Object,System.EventArgs)">
+	<summary>
+ [THAY ĐỔI MỚI]: Khi đóng Control / Form, tự động giải phóng tiến trình BarTender
+ để tránh bị treo tiến trình bartend.exe ngầm trong Task Manager
+ </summary>
+</member><member name="T:PFrmDmvt2.ScaleSerialPort">
+	<summary>
+ Cổng COM dành cho cân. Ưu tiên SerialPort của .NET và tự chuyển sang
+ Win32 khi driver USB-COM cũ từ chối bước SetupComm của .NET.
+ </summary>
+</member><member name="T:PFrmDmvt2.ScaleSerialConnection">
+	<summary>
+ Cấu hình cổng nối tiếp dùng chung cho màn hình thiết lập và màn hình nhập cân.
+ </summary>
+</member>
+</members>
+</doc>
